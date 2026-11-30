@@ -57,7 +57,7 @@ const gate=document.getElementById('passwordGate');if(sessionStorage.getItem('on
       for (var i = 0; i < sel.options.length; i++) {
         var v = sel.options[i].value;
         if (!v) continue;
-        if (v === name || v.split("（")[0] === name) { target = v; break; }
+        if (v === name || v.split("（")[0] === name || v.split("（")[0] === name.split("（")[0]) { target = v; break; }
       }
     }
     var label = document.querySelector('label[for="member"]');
