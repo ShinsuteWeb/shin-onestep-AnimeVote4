@@ -69,7 +69,7 @@ const gate=document.getElementById('passwordGate');if(sessionStorage.getItem('on
       sel.disabled = true;
       hide(label); hide(sel);
       if (helper) {
-        helper.textContent = "投票する人：" + target + "さん（ポータルで登録した名前）";
+        helper.textContent = "投票する人：" + target + "さん（ポータルで選択した名前）";
         helper.style.fontSize = "13px";
         helper.style.fontWeight = "600";
         helper.style.color = "var(--ink)";
@@ -86,7 +86,7 @@ const gate=document.getElementById('passwordGate');if(sessionStorage.getItem('on
     if (panel) {
       var guide = document.createElement("div");
       guide.style.cssText = "background:var(--soft);border-radius:14px;padding:18px;line-height:1.9;font-size:13.5px;color:#315e48";
-      guide.innerHTML = "投票するには、ポータルでお名前の登録が必要です。<br><a href=\"https://shinsuteweb.github.io/shin-onestep-portal/\" style=\"color:var(--green);font-weight:700\">シンOneStepポータルへ ›</a>";
+      guide.innerHTML = "投票するには、ポータルでお名前の選択が必要です。<br><a href=\"https://shinsuteweb.github.io/shin-onestep-portal/\" style=\"color:var(--green);font-weight:700\">シンOneStepポータルへ ›</a>";
       panel.appendChild(guide);
     }
   } catch (e) {}
